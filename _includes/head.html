@@ -11,11 +11,20 @@
 
     <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
 
+    {% if site.RSS %}
+    <link rel="alternate" type="application/rss+xml" title="{{ site.title | escape }} RSS" href="{{ site.rss_url | relative_url }}">
+    {% endif %}
     <!-- Bootstrap Core CSS -->
     <link rel="stylesheet" href="{{ " /css/bootstrap.min.css" | prepend: site.baseurl }}">
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="{{ " /css/hux-blog.min.css" | prepend: site.baseurl }}">
+
+    <link rel="stylesheet" href="{{ site.baseurl }}/css/subscription.css">
+
+    {% if page.url == '/subscribe/' %}
+    <link rel="stylesheet" href="{{ '/css/subscribe-page.css' | relative_url }}">
+    {% endif %}
 
     <!-- Pygments Github CSS -->
     <link rel="stylesheet" href="{{ " /css/syntax.css" | prepend: site.baseurl }}">

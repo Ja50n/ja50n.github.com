@@ -1,0 +1,44 @@
+---
+layout: default
+---
+<link rel="stylesheet" href="{{ site.baseurl }}/css/shelf.css">
+<header class="shelf-banner">
+  <small>JA50N &nbsp; / &nbsp; {{ page.english }}</small>
+  <h1>{{ page.title }}</h1>
+  <p>{{ page.description }}</p>
+</header>
+<main id="shelf" data-kind="{{ page.kind }}" data-base="{{ site.baseurl }}" data-source="{{ site.baseurl }}/data/douban/{{ page.kind }}s.json">
+  <div class="shelf-bar">
+    <div id="states" role="group" aria-label="记录分类"></div>
+    <input type="search" aria-label="搜索名称或短评" placeholder="搜索名称或短评">
+  </div>
+  <div class="shelf-filters">
+    <select id="year" aria-label="标记年份"><option value="">全部年份</option></select>
+    <select id="rating" aria-label="个人评分">
+      <option value="">全部评分</option>
+      {% for i in (1..5) reversed %}<option value="{{ i }}">{{ i }} 星</option>{% endfor %}
+      <option value="0">未评分</option>
+    </select>
+    <select id="order" aria-label="排序">
+      <option value="recent">最近标记</option><option value="old">最早标记</option>
+      <option value="high">评分最高</option><option value="low">评分最低</option>
+    </select>
+    <button id="clear" hidden>重置</button>
+    <span id="results" role="status">正在加载…</span>
+  </div>
+  <div id="records"></div>
+  <button id="more" hidden>加载更多</button>
+  <div class="shelf-foot"><span id="stamp"></span>
+    <a id="origin" target="_blank" rel="noopener noreferrer" href="https://{{ page.kind }}.douban.com/people/Ja50nQiu/">在豆瓣查看 ↗</a>
+  </div>
+  {% if page.kind == 'movie' %}
+  <aside id="credits" aria-label="海报来源" hidden>
+    <a href="https://www.themoviedb.org/" target="_blank" rel="noopener noreferrer"><img src="https://files.readme.io/29c6fee-blue_short.svg" width="98" alt="TMDB" loading="lazy"></a>
+    <span lang="en">This product uses the TMDB API but is not endorsed or certified by TMDB.</span>
+  </aside>
+  {% else %}
+  <aside id="credits">部分书封由 <a href="https://openlibrary.org/" target="_blank" rel="noopener noreferrer">Open Library</a> 提供</aside>
+  {% endif %}
+  <noscript>请启用 JavaScript 或前往豆瓣查看记录。</noscript>
+</main>
+<script defer src="{{ site.baseurl }}/js/shelf.js"></script>

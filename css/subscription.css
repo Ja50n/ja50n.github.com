@@ -1,0 +1,32 @@
+.short-about a.rss-subscribe,
+footer a.rss-subscribe {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 10px 20px;
+  border-radius: 24px;
+  border: 1px solid #f3c7a6;
+  background: #fff6ed;
+  color: #923809 !important;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: .02em;
+  white-space: nowrap;
+  text-decoration: none;
+  vertical-align: middle;
+  transition: background-color .15s, border-color .15s;
+}
+.rss-subscribe svg { color: #cb500b; }
+.short-about a.rss-subscribe:hover,
+footer a.rss-subscribe:hover {
+  background: #ffe8d4;
+  border-color: #dd7c3a;
+  text-decoration: none;
+}
+a.rss-subscribe:focus-visible {
+  outline: 3px solid #007389;
+  outline-offset: 4px;
+}

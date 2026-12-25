@@ -1,0 +1,3 @@
+{% comment %}The GitHub Pages development server replaces site.url with localhost.
+External readers and persistent RSS GUIDs must always use the public origin.{% endcomment %}
+{% if site.url contains 'localhost' or site.url contains '127.0.0.1' or site.url == nil %}https://ja50n.github.io{% else %}{{ site.url }}{% endif %}

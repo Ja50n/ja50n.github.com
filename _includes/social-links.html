@@ -1,0 +1,74 @@
+{% if site.RSS and page.url != '/subscribe/' %}
+<li>
+    <a class="rss-subscribe" href="{{ '/subscribe/' | relative_url }}" title="查看订阅方式和最近更新">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="5" cy="19" r="2.35" fill="currentColor"/>
+            <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"
+                  stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        RSS 订阅
+    </a>
+</li>
+{% endif %}
+{% if site.show_social_links and site.twitter_username %}
+<li>
+    <a href="https://twitter.com/{{ site.twitter_username }}">
+        <span class="fa-stack fa-lg">
+            <i class="fa fa-circle fa-stack-2x"></i>
+            <i class="fa fa-twitter fa-stack-1x fa-inverse"></i>
+        </span>
+    </a>
+</li>
+{% endif %}
+
+{% if site.zhihu_username %}
+<li>
+    <a target="_blank" href="https://www.zhihu.com/people/{{ site.zhihu_username }}">
+        <span class="fa-stack fa-lg">
+            <i class="fa fa-circle fa-stack-2x"></i>
+            <i class="fa  fa-stack-1x fa-inverse">知</i>
+        </span>
+    </a>
+</li>
+{% endif %}
+{% if site.show_social_links and site.weibo_username %}
+<li>
+    <a target="_blank" href="https://weibo.com/{{ site.weibo_username }}">
+        <span class="fa-stack fa-lg">
+            <i class="fa fa-circle fa-stack-2x"></i>
+            <i class="fa fa-weibo fa-stack-1x fa-inverse"></i>
+        </span>
+    </a>
+</li>
+{% endif %}
+{% if site.facebook_username %}
+<li>
+    <a target="_blank" href="https://www.facebook.com/{{ site.facebook_username }}">
+        <span class="fa-stack fa-lg">
+            <i class="fa fa-circle fa-stack-2x"></i>
+            <i class="fa fa-facebook fa-stack-1x fa-inverse"></i>
+        </span>
+    </a>
+</li>
+{% endif %}
+{% if site.show_social_links and site.github_username %}
+<li>
+    <a target="_blank" href="https://github.com/{{ site.github_username }}">
+        <span class="fa-stack fa-lg">
+            <i class="fa fa-circle fa-stack-2x"></i>
+            <i class="fa fa-github fa-stack-1x fa-inverse"></i>
+        </span>
+    </a>
+</li>
+{% endif %}
+{% if site.show_social_links and site.tele_username %}
+<li>
+    <a target="_blank" href="https://t.me/{{ site.tele_username }}">
+        <span class="fa-stack fa-lg">
+            <i class="fa fa-circle fa-stack-2x"></i>
+            <i class="fa fa-paper-plane fa-stack-1x fa-inverse">
+            </i>
+        </span>
+    </a>
+</li>
+{% endif %}

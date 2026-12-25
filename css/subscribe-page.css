@@ -1,0 +1,94 @@
+.feed-banner {
+  background: linear-gradient(110deg, #102833df, #0b273497), url('../img/blog-bg.jpg') center 47% / cover;
+  padding: 108px 16px 62px;
+  color: #fff;
+  text-align: center;
+}
+.feed-banner h1 {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  font-size: 46px;
+}
+.feed-banner p { margin: 16px 0 0; font-size: 16px; }
+.feed-page {
+  max-width: 704px;
+  padding: 0 22px;
+  margin: 42px auto 0;
+  color: #263841;
+  font-size: 16px;
+}
+.feed-page a { text-decoration: none; }
+.feed-page :focus-visible { outline: 3px solid #007389; outline-offset: 3px; }
+.feed-page label, .feed-latest h2 { margin: 0 0 15px; font-size: 19px; font-weight: 700; }
+.feed-copy, .feed-readers { display: flex; gap: 12px; }
+.feed-copy input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  padding: 0 15px;
+  background: #f7f9fa;
+  border: 1px solid #dce2e6;
+  border-radius: 9px;
+  color: #334650;
+  font: 15px/1.4 Consolas, monospace;
+  height: 50px;
+}
+.feed-copy button, .feed-readers a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  height: 50px;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: background .15s, border-color .15s;
+}
+.feed-copy button { border: 0; color: #fff; background: #bd490c; min-width: 158px; }
+.feed-copy button[hidden] { display: none; }
+.feed-copy button:hover { background: #9a3a08; }
+#feed-status { margin: 10px 0 24px; font-size: 14px; color: #5d6b75; }
+.feed-readers a {
+  position: relative;
+  flex: 1;
+  color: #243a43;
+  border: 1px solid #dce2e6;
+}
+.feed-readers a:hover { border-color: #83abae; background: #f3faf9; }
+.feed-readers span { position: absolute; right: 15px; color: #687b82; }
+.feed-page .feed-xml {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 7px;
+  margin: 10px auto 0;
+  width: fit-content;
+  color: #50646e;
+  font-size: 14px;
+}
+.feed-xml span { font: bold 14px monospace; }
+.feed-page .feed-xml:hover, .feed-latest a:hover { color: #007389; }
+.feed-latest { margin-top: 26px; border-top: 1px solid #dce2e6; padding-top: 30px; }
+.feed-latest h2 { margin-bottom: 8px; }
+.feed-latest ul { margin: 0; padding: 0; list-style: none; }
+.feed-latest li { border-bottom: 1px solid #edf0f2; }
+.feed-latest a { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; color: #253a44; padding: 14px 0; }
+.feed-latest time { font-size: 14px; color: #687681; font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (max-width: 600px) {
+  .feed-banner { padding: 90px 12px 40px; }
+  .feed-banner h1 { font-size: 34px; gap: 11px; }
+  .feed-banner svg { width: 34px; height: 34px; }
+  .feed-banner p { font-size: 14px; }
+  .feed-page { padding: 0 18px; margin-top: 28px; }
+  .feed-copy { flex-direction: column; gap: 10px; }
+  .feed-copy input { flex: auto; font-size: clamp(12px,3.7vw,16px); padding: 0 9px; }
+  .feed-readers { gap: 10px; }
+  .feed-readers a { gap: 6px; font-size: 14px; }
+  .feed-readers span { position: static; }
+  .feed-latest { margin-top: 18px; padding-top: 24px; }
+  .feed-latest a { gap: 10px; font-size: 15px; }
+  .feed-latest time { font-size: 12px; }
+}
