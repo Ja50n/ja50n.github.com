@@ -5,7 +5,7 @@ postid: post0512
 date:   2015-05-12 00:56:13
 tags: [Vision Pro, Machine Vision,VB.NET]
 categories: [Code]
-published: True
+published: false
 comments: True
 hand-excerpt: True
 ---
@@ -87,6 +87,7 @@ Private void GetFifoState(out Int32& numPending,out Int32& numReady,out Boolean&
 完成相机初始化,相机的运行由触发模式决定(自动/硬件触发).
 
 示例代码:
+
 ```vb
 'mAcqFifo 为定义的 cogAcqFifoTool 工具
 Dim numReadyVal, numPendingVal, myTicket, currentTrigNum As Integer
