@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f4f0e7">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="description" content="Jcomm 密钥生成器访问验证。">
+  <title>Jcomm 密钥生成器 · 访问验证</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="gate.css">
+  <script defer src="gate.js"></script>
+</head>
+<body>
+  <div class="gate-shell">
+    <header class="gate-topbar">
+      <div class="gate-brand" aria-label="Jcomm">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="8" cy="12" r="4"></circle>
+            <path d="M12 12h9M17.5 12v4M21 12v3"></path>
+          </svg>
+        </span>
+        <span class="brand-name">JCOMM</span>
+      </div>
+      <span class="gate-badge"><i aria-hidden="true"></i>访问验证</span>
+    </header>
+
+    <main class="gate-main">
+      <section class="gate-card" aria-labelledby="gateTitle">
+        <span class="gate-lock" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="34" height="34" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="10" y="21" width="28" height="21" rx="6"></rect>
+            <path d="M16 21v-5a8 8 0 0 1 16 0v5"></path>
+            <circle cx="24" cy="31" r="2.5" fill="currentColor" stroke="none"></circle>
+            <path d="M24 33.5V37"></path>
+          </svg>
+        </span>
+        <h1 id="gateTitle">输入访问密码</h1>
+        <p class="gate-lead">此工具已受密码保护。</p>
+
+        <form class="gate-form" id="unlockForm" novalidate autocomplete="off">
+          <label for="unlockPassword">访问密码</label>
+          <div class="password-field">
+            <span class="password-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4.2" y="8.6" width="11.6" height="8.2" rx="2.2"></rect>
+                <path d="M6.8 8.6V6.5a3.2 3.2 0 0 1 6.4 0v2.1"></path>
+              </svg>
+            </span>
+            <input id="unlockPassword" name="password" type="password" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" required aria-describedby="passwordHint unlockError" autofocus>
+            <button class="reveal-btn" type="button" id="togglePassword" aria-label="显示密码" aria-pressed="false" title="显示密码">
+              <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2.4 10s2.7-4.5 7.6-4.5 7.6 4.5 7.6 4.5-2.7 4.5-7.6 4.5S2.4 10 2.4 10Z"></path>
+                <circle cx="10" cy="10" r="2.1"></circle>
+              </svg>
+            </button>
+          </div>
+          <div class="password-meta">
+            <span id="passwordHint">区分大小写</span>
+            <span class="caps-hint" id="capsHint" hidden>大写锁定已开启</span>
+          </div>
+          <p class="gate-error" id="unlockError" role="alert" hidden></p>
+          <button class="unlock-button" type="submit" id="unlockButton">
+            <span class="unlock-spinner" id="unlockSpinner" aria-hidden="true" hidden></span>
+            <span id="unlockLabel">解锁</span>
+            <svg class="unlock-arrow" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 10h12M11.5 5.5 16 10l-4.5 4.5"></path>
+            </svg>
+          </button>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <noscript>
+    <div class="gate-noscript">此页面需要启用 JavaScript。</div>
+  </noscript>
+</body>
+</html>
