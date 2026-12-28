@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 更换主题，更换心情
+title: 换个主题，换种心情
 date: 2018-11-26 21:46:00
 postid: post181126
 categories: [Method]

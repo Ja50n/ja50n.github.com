@@ -1,6 +1,6 @@
 ---
 layout: post
-title: In-Sight 与 OMRON PLC 使用 FINS/UDP 方式通讯
+title: 康耐视 In-Sight 与欧姆龙 PLC 的 FINS/UDP 通信实践
 date: 2019-01-03 17:59:10
 postid: post190103
 categories: [Life]
