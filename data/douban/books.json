@@ -1,9 +1,23 @@
 {
   "collect": {
     "label": "读过",
-    "total": 25,
+    "total": 26,
     "complete": true,
     "items": [
+      {
+        "id": "3066477",
+        "title": "三体Ⅱ",
+        "rating": 5,
+        "date": "2026-12-25",
+        "comment": ""
+      },
+      {
+        "id": "5363767",
+        "title": "三体Ⅲ",
+        "rating": 5,
+        "date": "2026-12-25",
+        "comment": ""
+      },
       {
         "id": "35596032",
         "title": "山",
@@ -171,16 +185,9 @@
         "rating": 5,
         "date": "2018-11-10",
         "comment": ""
-      },
-      {
-        "id": "6518605",
-        "title": "三体全集",
-        "rating": 0,
-        "date": "2018-11-01",
-        "comment": ""
       }
     ],
-    "updated": "2026-12-25"
+    "updated": "2026-12-29"
   },
   "do": {
     "label": "在读",
